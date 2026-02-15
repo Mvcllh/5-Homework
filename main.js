@@ -1,21 +1,10 @@
 
 
 
-let num = prompt('введите значение');
+let num = prompt("Введите значение");
 
-if (num === null || num.trim() === "" || isNaN(num)) {
-  alert("введите только числа");
-} else {
+(num === null || num.trim() === "" || isNaN(num)) 
+    ? alert("Введите только числа") 
+    : (n => { switch(n % 2) { case 0: alert("четное"); break; default: alert("нечетное"); } })(Number(num));
 
-    num = Number(num)
-
-switch (num % 2) {
-    case 0:
-      alert("четное");
-      break;
-    default:
-      alert("нечетное");
-      break;
-  }
-}
 
